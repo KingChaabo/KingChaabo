@@ -7,7 +7,7 @@ Ich entwickle am liebsten Backend-Software und verteilte Systeme und beschäftig
 - **Sprachen:** Java, C#, Python, C, SQL
 - **Backend:** Spring Boot, FastAPI, REST, gRPC
 - **KI:** Sprachmodelle per API und lokal (Ollama), LLM-Evaluation
-- **In Einarbeitung:** Docker, CI/CD, Cloud
+- **Weitere:** Docker, CI/CD, Cloud, Kubernetes
 
 ### Ausgewählte Projekte
 - 🔐 **[chatbot-sicherheitstester](https://github.com/KingChaabo/chatbot-sicherheitstester)**: automatischer Sicherheitstest für deutschsprachige Chatbots nach OWASP Top 10 für LLM-Anwendungen
