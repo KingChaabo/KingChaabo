@@ -4,7 +4,7 @@ Masterstudent der Praktischen Informatik an der HTW des Saarlandes in Saarbrück
 Ich entwickle am liebsten Backend-Software und verteilte Systeme und beschäftige mich gerade intensiv mit Softwarearchitektur und den neuesten KI-Technologien.
 
 ### Womit ich arbeite
-- **Sprachen:** Java, Python, C, SQL
+- **Sprachen:** Java, C#, Python, C, SQL
 - **Backend:** Spring Boot, FastAPI, REST, gRPC
 - **KI:** Sprachmodelle per API und lokal (Ollama), LLM-Evaluation
 - **In Einarbeitung:** Docker, CI/CD, Cloud
