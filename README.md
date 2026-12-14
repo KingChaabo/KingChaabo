@@ -16,6 +16,8 @@ Ich entwickle am liebsten Backend-Software und verteilte Systeme und beschäftig
 - 🎮 **[Webanwendung für ein fiktives Spiel](https://github.com/erlogit/Internet-Technologien)**: Full-Stack-Projekt mit Frontend, Backend und Datenbank
 - 🧠 **[Bachelorarbeit](https://github.com/KingChaabo/Evaluierung-lokaler-KI-Modelle-auf-Android-fuer-BCI-Anwendungen)**: lokale Sprachmodelle auf Android für BCI-Anwendungen
 
+Weitere Studienprojekte liegen im GitLab der Hochschule (nicht öffentlich), z. B. ein verteiltes Task-Queue-System im Team (Spring Boot, gRPC, ZeroMQ, Scrum) und eine Microservices-Anwendung mit Docker Compose.
+
 ### Erfahrung
 Android-Entwicklung im Bereich Brain-Computer-Interfaces: Echtzeit-Auswertung von EEG-Daten per Bluetooth (Java, MVVM, Room).
 
